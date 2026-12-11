@@ -8,6 +8,15 @@ set('application', 'mi-proyecto-laravel');
 
 set('repository', 'https://github.com/AlonsoSpain/laravel-app');
 
+// La rama principal de este repositorio se llama master.
+set('branch', 'master');
+
+// Extrae el contenido de src como raíz de la release.
+set('sub_directory', 'src');
+set('update_code_strategy', 'archive');
+
+set('public_path', 'public');
+
 set('keep_releases', 5);
 
 set('git_tty', true);
