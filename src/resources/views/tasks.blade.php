@@ -24,7 +24,7 @@
 </head>
 <body>
 <div class="card">
-    <h1>Todo List by Alonso--</h1>
+    <h1>Todo List by Alonso Nunez</h1>
 
     @error('title')
         <div class="error">{{ $message }}</div>
